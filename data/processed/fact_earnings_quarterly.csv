@@ -1,0 +1,601 @@
+quarter,year,sector,avg_weekly_eur,annualised_eur
+2008Q1,2008,Accommodation and food service activities (I),347.53,18071.56
+2008Q2,2008,Accommodation and food service activities (I),346.15,17999.8
+2008Q3,2008,Accommodation and food service activities (I),350.46,18223.92
+2008Q4,2008,Accommodation and food service activities (I),348.21,18106.92
+2009Q1,2009,Accommodation and food service activities (I),332.98,17314.96
+2009Q2,2009,Accommodation and food service activities (I),342.78,17824.56
+2009Q3,2009,Accommodation and food service activities (I),340.04,17682.08
+2009Q4,2009,Accommodation and food service activities (I),338.86,17620.72
+2010Q1,2010,Accommodation and food service activities (I),316.22,16443.44
+2010Q2,2010,Accommodation and food service activities (I),329.27,17122.04
+2010Q3,2010,Accommodation and food service activities (I),332.98,17314.96
+2010Q4,2010,Accommodation and food service activities (I),323.92,16843.84
+2011Q1,2011,Accommodation and food service activities (I),302.92,15751.84
+2011Q2,2011,Accommodation and food service activities (I),328.95,17105.4
+2011Q3,2011,Accommodation and food service activities (I),338.62,17608.24
+2011Q4,2011,Accommodation and food service activities (I),326.36,16970.72
+2012Q1,2012,Accommodation and food service activities (I),297.22,15455.44
+2012Q2,2012,Accommodation and food service activities (I),312.35,16242.2
+2012Q3,2012,Accommodation and food service activities (I),323.06,16799.12
+2012Q4,2012,Accommodation and food service activities (I),319.68,16623.36
+2013Q1,2013,Accommodation and food service activities (I),292.89,15230.28
+2013Q2,2013,Accommodation and food service activities (I),307.9,16010.8
+2013Q3,2013,Accommodation and food service activities (I),319.78,16628.56
+2013Q4,2013,Accommodation and food service activities (I),314.8,16369.6
+2014Q1,2014,Accommodation and food service activities (I),306.76,15951.52
+2014Q2,2014,Accommodation and food service activities (I),318.72,16573.44
+2014Q3,2014,Accommodation and food service activities (I),320.55,16668.6
+2014Q4,2014,Accommodation and food service activities (I),320.87,16685.24
+2015Q1,2015,Accommodation and food service activities (I),307.36,15982.72
+2015Q2,2015,Accommodation and food service activities (I),323.61,16827.72
+2015Q3,2015,Accommodation and food service activities (I),322.05,16746.6
+2015Q4,2015,Accommodation and food service activities (I),323.88,16841.76
+2016Q1,2016,Accommodation and food service activities (I),315.86,16424.72
+2016Q2,2016,Accommodation and food service activities (I),332.13,17270.76
+2016Q3,2016,Accommodation and food service activities (I),338.86,17620.72
+2016Q4,2016,Accommodation and food service activities (I),335.04,17422.08
+2017Q1,2017,Accommodation and food service activities (I),323.41,16817.32
+2017Q2,2017,Accommodation and food service activities (I),340.69,17715.88
+2017Q3,2017,Accommodation and food service activities (I),342.76,17823.52
+2017Q4,2017,Accommodation and food service activities (I),346.64,18025.28
+2018Q1,2018,Accommodation and food service activities (I),330.95,17209.4
+2018Q2,2018,Accommodation and food service activities (I),350.06,18203.12
+2018Q3,2018,Accommodation and food service activities (I),368.18,19145.36
+2018Q4,2018,Accommodation and food service activities (I),354.96,18457.92
+2019Q1,2019,Accommodation and food service activities (I),351.07,18255.64
+2019Q2,2019,Accommodation and food service activities (I),365.97,19030.44
+2019Q3,2019,Accommodation and food service activities (I),376.82,19594.64
+2019Q4,2019,Accommodation and food service activities (I),379.14,19715.28
+2020Q1,2020,Accommodation and food service activities (I),360.08,18724.16
+2020Q2,2020,Accommodation and food service activities (I),406.41,21133.32
+2020Q3,2020,Accommodation and food service activities (I),387.95,20173.4
+2020Q4,2020,Accommodation and food service activities (I),391.21,20342.92
+2021Q1,2021,Accommodation and food service activities (I),388.92,20223.84
+2021Q2,2021,Accommodation and food service activities (I),377.67,19638.84
+2021Q3,2021,Accommodation and food service activities (I),403.83,20999.16
+2021Q4,2021,Accommodation and food service activities (I),391.15,20339.8
+2022Q1,2022,Accommodation and food service activities (I),391.46,20355.92
+2022Q2,2022,Accommodation and food service activities (I),408.28,21230.56
+2022Q3,2022,Accommodation and food service activities (I),421.93,21940.36
+2022Q4,2022,Accommodation and food service activities (I),409.23,21279.96
+2023Q1,2023,Accommodation and food service activities (I),424.93,22096.36
+2023Q2,2023,Accommodation and food service activities (I),432.25,22477.0
+2023Q3,2023,Accommodation and food service activities (I),428.39,22276.28
+2023Q4,2023,Accommodation and food service activities (I),438.66,22810.32
+2024Q1,2024,Accommodation and food service activities (I),441.28,22946.56
+2024Q2,2024,Accommodation and food service activities (I),446.41,23213.32
+2024Q3,2024,Accommodation and food service activities (I),447.14,23251.28
+2024Q4,2024,Accommodation and food service activities (I),448.2,23306.4
+2025Q1,2025,Accommodation and food service activities (I),448.3,23311.6
+2025Q2,2025,Accommodation and food service activities (I),470.59,24470.68
+2025Q3,2025,Accommodation and food service activities (I),478.26,24869.52
+2025Q4,2025,Accommodation and food service activities (I),473.63,24628.76
+2026Q1,2026,Accommodation and food service activities (I),468.23,24347.96
+2026Q2,2026,Accommodation and food service activities (I),500.18,26009.36
+2026Q3,2026,Accommodation and food service activities (I),514.54,26756.08
+2008Q1,2008,All NACE economic sectors,704.6,36639.2
+2008Q2,2008,All NACE economic sectors,705.28,36674.56
+2008Q3,2008,All NACE economic sectors,696.11,36197.72
+2008Q4,2008,All NACE economic sectors,721.89,37538.28
+2009Q1,2009,All NACE economic sectors,709.55,36896.6
+2009Q2,2009,All NACE economic sectors,700.75,36439.0
+2009Q3,2009,All NACE economic sectors,698.47,36320.44
+2009Q4,2009,All NACE economic sectors,721.28,37506.56
+2010Q1,2010,All NACE economic sectors,689.32,35844.64
+2010Q2,2010,All NACE economic sectors,696.9,36238.8
+2010Q3,2010,All NACE economic sectors,700.23,36411.96
+2010Q4,2010,All NACE economic sectors,704.11,36613.72
+2011Q1,2011,All NACE economic sectors,684.87,35613.24
+2011Q2,2011,All NACE economic sectors,687.49,35749.48
+2011Q3,2011,All NACE economic sectors,686.59,35702.68
+2011Q4,2011,All NACE economic sectors,696.84,36235.68
+2012Q1,2012,All NACE economic sectors,698.71,36332.92
+2012Q2,2012,All NACE economic sectors,691.62,35964.24
+2012Q3,2012,All NACE economic sectors,692.13,35990.76
+2012Q4,2012,All NACE economic sectors,691.84,35975.68
+2013Q1,2013,All NACE economic sectors,693.21,36046.92
+2013Q2,2013,All NACE economic sectors,695.65,36173.8
+2013Q3,2013,All NACE economic sectors,682.79,35505.08
+2013Q4,2013,All NACE economic sectors,694.03,36089.56
+2014Q1,2014,All NACE economic sectors,699.67,36382.84
+2014Q2,2014,All NACE economic sectors,694.08,36092.16
+2014Q3,2014,All NACE economic sectors,676.58,35182.16
+2014Q4,2014,All NACE economic sectors,702.07,36507.64
+2015Q1,2015,All NACE economic sectors,701.11,36457.72
+2015Q2,2015,All NACE economic sectors,699.22,36359.44
+2015Q3,2015,All NACE economic sectors,692.79,36025.08
+2015Q4,2015,All NACE economic sectors,711.23,36983.96
+2016Q1,2016,All NACE economic sectors,714.26,37141.52
+2016Q2,2016,All NACE economic sectors,706.33,36729.16
+2016Q3,2016,All NACE economic sectors,702.97,36554.44
+2016Q4,2016,All NACE economic sectors,717.52,37311.04
+2017Q1,2017,All NACE economic sectors,725.12,37706.24
+2017Q2,2017,All NACE economic sectors,720.52,37467.04
+2017Q3,2017,All NACE economic sectors,717.55,37312.6
+2017Q4,2017,All NACE economic sectors,731.86,38056.72
+2018Q1,2018,All NACE economic sectors,744.56,38717.12
+2018Q2,2018,All NACE economic sectors,745.03,38741.56
+2018Q3,2018,All NACE economic sectors,742.71,38620.92
+2018Q4,2018,All NACE economic sectors,755.99,39311.48
+2019Q1,2019,All NACE economic sectors,771.43,40114.36
+2019Q2,2019,All NACE economic sectors,771.39,40112.28
+2019Q3,2019,All NACE economic sectors,769.09,39992.68
+2019Q4,2019,All NACE economic sectors,786.36,40890.72
+2020Q1,2020,All NACE economic sectors,799.96,41597.92
+2020Q2,2020,All NACE economic sectors,817.34,42501.68
+2020Q3,2020,All NACE economic sectors,795.04,41342.08
+2020Q4,2020,All NACE economic sectors,847.54,44072.08
+2021Q1,2021,All NACE economic sectors,860.45,44743.4
+2021Q2,2021,All NACE economic sectors,851.14,44259.28
+2021Q3,2021,All NACE economic sectors,838.47,43600.44
+2021Q4,2021,All NACE economic sectors,864.63,44960.76
+2022Q1,2022,All NACE economic sectors,887.17,46132.84
+2022Q2,2022,All NACE economic sectors,873.32,45412.64
+2022Q3,2022,All NACE economic sectors,869.17,45196.84
+2022Q4,2022,All NACE economic sectors,904.69,47043.88
+2023Q1,2023,All NACE economic sectors,926.05,48154.6
+2023Q2,2023,All NACE economic sectors,912.12,47430.24
+2023Q3,2023,All NACE economic sectors,907.1,47169.2
+2023Q4,2023,All NACE economic sectors,927.98,48254.96
+2024Q1,2024,All NACE economic sectors,972.2,50554.4
+2024Q2,2024,All NACE economic sectors,964.54,50156.08
+2024Q3,2024,All NACE economic sectors,956.56,49741.12
+2024Q4,2024,All NACE economic sectors,981.45,51035.4
+2025Q1,2025,All NACE economic sectors,1029.81,53550.12
+2025Q2,2025,All NACE economic sectors,1007.58,52394.16
+2025Q3,2025,All NACE economic sectors,996.1,51797.2
+2025Q4,2025,All NACE economic sectors,1011.81,52614.12
+2026Q1,2026,All NACE economic sectors,1064.59,55358.68
+2026Q2,2026,All NACE economic sectors,1042.11,54189.72
+2026Q3,2026,All NACE economic sectors,1032.46,53687.92
+2008Q1,2008,Financial and insurance activities (K),1168.67,60770.84
+2008Q2,2008,Financial and insurance activities (K),1118.38,58155.76
+2008Q3,2008,Financial and insurance activities (K),947.33,49261.16
+2008Q4,2008,Financial and insurance activities (K),1022.61,53175.72
+2009Q1,2009,Financial and insurance activities (K),1034.62,53800.24
+2009Q2,2009,Financial and insurance activities (K),967.9,50330.8
+2009Q3,2009,Financial and insurance activities (K),938.56,48805.12
+2009Q4,2009,Financial and insurance activities (K),1017.41,52905.32
+2010Q1,2010,Financial and insurance activities (K),1053.98,54806.96
+2010Q2,2010,Financial and insurance activities (K),1030.81,53602.12
+2010Q3,2010,Financial and insurance activities (K),1004.51,52234.52
+2010Q4,2010,Financial and insurance activities (K),1061.8,55213.6
+2011Q1,2011,Financial and insurance activities (K),1081.53,56239.56
+2011Q2,2011,Financial and insurance activities (K),1014.64,52761.28
+2011Q3,2011,Financial and insurance activities (K),993.89,51682.28
+2011Q4,2011,Financial and insurance activities (K),1018.94,52984.88
+2012Q1,2012,Financial and insurance activities (K),1065.73,55417.96
+2012Q2,2012,Financial and insurance activities (K),1020.11,53045.72
+2012Q3,2012,Financial and insurance activities (K),1018.92,52983.84
+2012Q4,2012,Financial and insurance activities (K),1007.15,52371.8
+2013Q1,2013,Financial and insurance activities (K),1102.05,57306.6
+2013Q2,2013,Financial and insurance activities (K),1030.34,53577.68
+2013Q3,2013,Financial and insurance activities (K),1001.25,52065.0
+2013Q4,2013,Financial and insurance activities (K),1035.9,53866.8
+2014Q1,2014,Financial and insurance activities (K),1171.38,60911.76
+2014Q2,2014,Financial and insurance activities (K),1039.44,54050.88
+2014Q3,2014,Financial and insurance activities (K),994.81,51730.12
+2014Q4,2014,Financial and insurance activities (K),1145.83,59583.16
+2015Q1,2015,Financial and insurance activities (K),1150.37,59819.24
+2015Q2,2015,Financial and insurance activities (K),1031.44,53634.88
+2015Q3,2015,Financial and insurance activities (K),1017.12,52890.24
+2015Q4,2015,Financial and insurance activities (K),1061.14,55179.28
+2016Q1,2016,Financial and insurance activities (K),1212.42,63045.84
+2016Q2,2016,Financial and insurance activities (K),1069.76,55627.52
+2016Q3,2016,Financial and insurance activities (K),1030.66,53594.32
+2016Q4,2016,Financial and insurance activities (K),1066.24,55444.48
+2017Q1,2017,Financial and insurance activities (K),1235.35,64238.2
+2017Q2,2017,Financial and insurance activities (K),1093.31,56852.12
+2017Q3,2017,Financial and insurance activities (K),1055.36,54878.72
+2017Q4,2017,Financial and insurance activities (K),1085.72,56457.44
+2018Q1,2018,Financial and insurance activities (K),1301.23,67663.96
+2018Q2,2018,Financial and insurance activities (K),1159.11,60273.72
+2018Q3,2018,Financial and insurance activities (K),1097.47,57068.44
+2018Q4,2018,Financial and insurance activities (K),1154.73,60045.96
+2019Q1,2019,Financial and insurance activities (K),1339.56,69657.12
+2019Q2,2019,Financial and insurance activities (K),1203.17,62564.84
+2019Q3,2019,Financial and insurance activities (K),1133.08,58920.16
+2019Q4,2019,Financial and insurance activities (K),1176.88,61197.76
+2020Q1,2020,Financial and insurance activities (K),1350.23,70211.96
+2020Q2,2020,Financial and insurance activities (K),1227.57,63833.64
+2020Q3,2020,Financial and insurance activities (K),1173.86,61040.72
+2020Q4,2020,Financial and insurance activities (K),1239.17,64436.84
+2021Q1,2021,Financial and insurance activities (K),1419.61,73819.72
+2021Q2,2021,Financial and insurance activities (K),1269.03,65989.56
+2021Q3,2021,Financial and insurance activities (K),1207.33,62781.16
+2021Q4,2021,Financial and insurance activities (K),1279.61,66539.72
+2022Q1,2022,Financial and insurance activities (K),1469.71,76424.92
+2022Q2,2022,Financial and insurance activities (K),1300.39,67620.28
+2022Q3,2022,Financial and insurance activities (K),1257.39,65384.28
+2022Q4,2022,Financial and insurance activities (K),1331.54,69240.08
+2023Q1,2023,Financial and insurance activities (K),1575.56,81929.12
+2023Q2,2023,Financial and insurance activities (K),1383.01,71916.52
+2023Q3,2023,Financial and insurance activities (K),1291.01,67132.52
+2023Q4,2023,Financial and insurance activities (K),1371.57,71321.64
+2024Q1,2024,Financial and insurance activities (K),1617.69,84119.88
+2024Q2,2024,Financial and insurance activities (K),1467.23,76295.96
+2024Q3,2024,Financial and insurance activities (K),1370.87,71285.24
+2024Q4,2024,Financial and insurance activities (K),1418.48,73760.96
+2025Q1,2025,Financial and insurance activities (K),1770.0,92040.0
+2025Q2,2025,Financial and insurance activities (K),1510.98,78570.96
+2025Q3,2025,Financial and insurance activities (K),1412.68,73459.36
+2025Q4,2025,Financial and insurance activities (K),1496.39,77812.28
+2026Q1,2026,Financial and insurance activities (K),1831.56,95241.12
+2026Q2,2026,Financial and insurance activities (K),1560.07,81123.64
+2026Q3,2026,Financial and insurance activities (K),1462.34,76041.68
+2008Q1,2008,Human health and social work activities (Q),711.18,36981.36
+2008Q2,2008,Human health and social work activities (Q),748.05,38898.6
+2008Q3,2008,Human health and social work activities (Q),726.5,37778.0
+2008Q4,2008,Human health and social work activities (Q),772.11,40149.72
+2009Q1,2009,Human health and social work activities (Q),737.9,38370.8
+2009Q2,2009,Human health and social work activities (Q),753.63,39188.76
+2009Q3,2009,Human health and social work activities (Q),759.0,39468.0
+2009Q4,2009,Human health and social work activities (Q),795.86,41384.72
+2010Q1,2010,Human health and social work activities (Q),708.68,36851.36
+2010Q2,2010,Human health and social work activities (Q),727.66,37838.32
+2010Q3,2010,Human health and social work activities (Q),758.06,39419.12
+2010Q4,2010,Human health and social work activities (Q),729.27,37922.04
+2011Q1,2011,Human health and social work activities (Q),717.64,37317.28
+2011Q2,2011,Human health and social work activities (Q),718.21,37346.92
+2011Q3,2011,Human health and social work activities (Q),713.37,37095.24
+2011Q4,2011,Human health and social work activities (Q),719.5,37414.0
+2012Q1,2012,Human health and social work activities (Q),711.88,37017.76
+2012Q2,2012,Human health and social work activities (Q),713.16,37084.32
+2012Q3,2012,Human health and social work activities (Q),705.34,36677.68
+2012Q4,2012,Human health and social work activities (Q),695.19,36149.88
+2013Q1,2013,Human health and social work activities (Q),688.9,35822.8
+2013Q2,2013,Human health and social work activities (Q),703.44,36578.88
+2013Q3,2013,Human health and social work activities (Q),687.02,35725.04
+2013Q4,2013,Human health and social work activities (Q),672.36,34962.72
+2014Q1,2014,Human health and social work activities (Q),667.76,34723.52
+2014Q2,2014,Human health and social work activities (Q),678.05,35258.6
+2014Q3,2014,Human health and social work activities (Q),668.71,34772.92
+2014Q4,2014,Human health and social work activities (Q),678.89,35302.28
+2015Q1,2015,Human health and social work activities (Q),669.43,34810.36
+2015Q2,2015,Human health and social work activities (Q),674.34,35065.68
+2015Q3,2015,Human health and social work activities (Q),671.71,34928.92
+2015Q4,2015,Human health and social work activities (Q),695.83,36183.16
+2016Q1,2016,Human health and social work activities (Q),678.15,35263.8
+2016Q2,2016,Human health and social work activities (Q),681.13,35418.76
+2016Q3,2016,Human health and social work activities (Q),686.76,35711.52
+2016Q4,2016,Human health and social work activities (Q),684.92,35615.84
+2017Q1,2017,Human health and social work activities (Q),690.23,35891.96
+2017Q2,2017,Human health and social work activities (Q),698.42,36317.84
+2017Q3,2017,Human health and social work activities (Q),701.0,36452.0
+2017Q4,2017,Human health and social work activities (Q),703.46,36579.92
+2018Q1,2018,Human health and social work activities (Q),710.66,36954.32
+2018Q2,2018,Human health and social work activities (Q),717.7,37320.4
+2018Q3,2018,Human health and social work activities (Q),715.26,37193.52
+2018Q4,2018,Human health and social work activities (Q),723.39,37616.28
+2019Q1,2019,Human health and social work activities (Q),725.28,37714.56
+2019Q2,2019,Human health and social work activities (Q),749.62,38980.24
+2019Q3,2019,Human health and social work activities (Q),727.1,37809.2
+2019Q4,2019,Human health and social work activities (Q),750.94,39048.88
+2020Q1,2020,Human health and social work activities (Q),762.75,39663.0
+2020Q2,2020,Human health and social work activities (Q),763.16,39684.32
+2020Q3,2020,Human health and social work activities (Q),758.21,39426.92
+2020Q4,2020,Human health and social work activities (Q),787.82,40966.64
+2021Q1,2021,Human health and social work activities (Q),781.29,40627.08
+2021Q2,2021,Human health and social work activities (Q),783.19,40725.88
+2021Q3,2021,Human health and social work activities (Q),809.06,42071.12
+2021Q4,2021,Human health and social work activities (Q),806.35,41930.2
+2022Q1,2022,Human health and social work activities (Q),813.52,42303.04
+2022Q2,2022,Human health and social work activities (Q),812.33,42241.16
+2022Q3,2022,Human health and social work activities (Q),826.43,42974.36
+2022Q4,2022,Human health and social work activities (Q),866.85,45076.2
+2023Q1,2023,Human health and social work activities (Q),853.93,44404.36
+2023Q2,2023,Human health and social work activities (Q),858.3,44631.6
+2023Q3,2023,Human health and social work activities (Q),885.07,46023.64
+2023Q4,2023,Human health and social work activities (Q),887.91,46171.32
+2024Q1,2024,Human health and social work activities (Q),901.55,46880.6
+2024Q2,2024,Human health and social work activities (Q),900.1,46805.2
+2024Q3,2024,Human health and social work activities (Q),927.79,48245.08
+2024Q4,2024,Human health and social work activities (Q),934.51,48594.52
+2025Q1,2025,Human health and social work activities (Q),951.78,49492.56
+2025Q2,2025,Human health and social work activities (Q),949.2,49358.4
+2025Q3,2025,Human health and social work activities (Q),978.31,50872.12
+2025Q4,2025,Human health and social work activities (Q),972.08,50548.16
+2026Q1,2026,Human health and social work activities (Q),1005.83,52303.16
+2026Q2,2026,Human health and social work activities (Q),977.53,50831.56
+2026Q3,2026,Human health and social work activities (Q),1004.34,52225.68
+2008Q1,2008,Industry (B to E),799.99,41599.48
+2008Q2,2008,Industry (B to E),783.37,40735.24
+2008Q3,2008,Industry (B to E),777.33,40421.16
+2008Q4,2008,Industry (B to E),818.55,42564.6
+2009Q1,2009,Industry (B to E),806.38,41931.76
+2009Q2,2009,Industry (B to E),794.69,41323.88
+2009Q3,2009,Industry (B to E),773.77,40236.04
+2009Q4,2009,Industry (B to E),831.98,43262.96
+2010Q1,2010,Industry (B to E),803.02,41757.04
+2010Q2,2010,Industry (B to E),814.07,42331.64
+2010Q3,2010,Industry (B to E),811.43,42194.36
+2010Q4,2010,Industry (B to E),815.26,42393.52
+2011Q1,2011,Industry (B to E),807.37,41983.24
+2011Q2,2011,Industry (B to E),800.77,41640.04
+2011Q3,2011,Industry (B to E),791.86,41176.72
+2011Q4,2011,Industry (B to E),817.6,42515.2
+2012Q1,2012,Industry (B to E),829.7,43144.4
+2012Q2,2012,Industry (B to E),813.77,42316.04
+2012Q3,2012,Industry (B to E),808.25,42029.0
+2012Q4,2012,Industry (B to E),815.29,42395.08
+2013Q1,2013,Industry (B to E),820.35,42658.2
+2013Q2,2013,Industry (B to E),813.97,42326.44
+2013Q3,2013,Industry (B to E),805.41,41881.32
+2013Q4,2013,Industry (B to E),831.34,43229.68
+2014Q1,2014,Industry (B to E),862.33,44841.16
+2014Q2,2014,Industry (B to E),847.34,44061.68
+2014Q3,2014,Industry (B to E),828.06,43059.12
+2014Q4,2014,Industry (B to E),854.33,44425.16
+2015Q1,2015,Industry (B to E),854.77,44448.04
+2015Q2,2015,Industry (B to E),843.79,43877.08
+2015Q3,2015,Industry (B to E),830.17,43168.84
+2015Q4,2015,Industry (B to E),855.32,44476.64
+2016Q1,2016,Industry (B to E),878.55,45684.6
+2016Q2,2016,Industry (B to E),849.22,44159.44
+2016Q3,2016,Industry (B to E),837.85,43568.2
+2016Q4,2016,Industry (B to E),863.29,44891.08
+2017Q1,2017,Industry (B to E),890.83,46323.16
+2017Q2,2017,Industry (B to E),853.06,44359.12
+2017Q3,2017,Industry (B to E),851.78,44292.56
+2017Q4,2017,Industry (B to E),882.56,45893.12
+2018Q1,2018,Industry (B to E),907.18,47173.36
+2018Q2,2018,Industry (B to E),887.2,46134.4
+2018Q3,2018,Industry (B to E),875.59,45530.68
+2018Q4,2018,Industry (B to E),899.32,46764.64
+2019Q1,2019,Industry (B to E),927.18,48213.36
+2019Q2,2019,Industry (B to E),898.56,46725.12
+2019Q3,2019,Industry (B to E),883.16,45924.32
+2019Q4,2019,Industry (B to E),914.93,47576.36
+2020Q1,2020,Industry (B to E),955.0,49660.0
+2020Q2,2020,Industry (B to E),900.63,46832.76
+2020Q3,2020,Industry (B to E),890.31,46296.12
+2020Q4,2020,Industry (B to E),969.9,50434.8
+2021Q1,2021,Industry (B to E),989.25,51441.0
+2021Q2,2021,Industry (B to E),942.47,49008.44
+2021Q3,2021,Industry (B to E),945.54,49168.08
+2021Q4,2021,Industry (B to E),981.33,51029.16
+2022Q1,2022,Industry (B to E),1023.01,53196.52
+2022Q2,2022,Industry (B to E),992.78,51624.56
+2022Q3,2022,Industry (B to E),970.63,50472.76
+2022Q4,2022,Industry (B to E),1016.4,52852.8
+2023Q1,2023,Industry (B to E),1098.98,57146.96
+2023Q2,2023,Industry (B to E),1043.02,54237.04
+2023Q3,2023,Industry (B to E),1024.45,53271.4
+2023Q4,2023,Industry (B to E),1063.98,55326.96
+2024Q1,2024,Industry (B to E),1174.85,61092.2
+2024Q2,2024,Industry (B to E),1089.5,56654.0
+2024Q3,2024,Industry (B to E),1078.98,56106.96
+2024Q4,2024,Industry (B to E),1122.03,58345.56
+2025Q1,2025,Industry (B to E),1231.95,64061.4
+2025Q2,2025,Industry (B to E),1126.36,58570.72
+2025Q3,2025,Industry (B to E),1114.62,57960.24
+2025Q4,2025,Industry (B to E),1128.84,58699.68
+2026Q1,2026,Industry (B to E),1258.63,65448.76
+2026Q2,2026,Industry (B to E),1160.58,60350.16
+2026Q3,2026,Industry (B to E),1149.32,59764.64
+2008Q1,2008,Information and communication (J),998.02,51897.04
+2008Q2,2008,Information and communication (J),920.1,47845.2
+2008Q3,2008,Information and communication (J),976.99,50803.48
+2008Q4,2008,Information and communication (J),959.86,49912.72
+2009Q1,2009,Information and communication (J),945.07,49143.64
+2009Q2,2009,Information and communication (J),917.85,47728.2
+2009Q3,2009,Information and communication (J),915.42,47601.84
+2009Q4,2009,Information and communication (J),967.41,50305.32
+2010Q1,2010,Information and communication (J),915.92,47627.84
+2010Q2,2010,Information and communication (J),915.86,47624.72
+2010Q3,2010,Information and communication (J),987.12,51330.24
+2010Q4,2010,Information and communication (J),953.36,49574.72
+2011Q1,2011,Information and communication (J),952.15,49511.8
+2011Q2,2011,Information and communication (J),937.32,48740.64
+2011Q3,2011,Information and communication (J),969.62,50420.24
+2011Q4,2011,Information and communication (J),967.2,50294.4
+2012Q1,2012,Information and communication (J),1042.34,54201.68
+2012Q2,2012,Information and communication (J),979.04,50910.08
+2012Q3,2012,Information and communication (J),987.95,51373.4
+2012Q4,2012,Information and communication (J),994.78,51728.56
+2013Q1,2013,Information and communication (J),1038.69,54011.88
+2013Q2,2013,Information and communication (J),1020.3,53055.6
+2013Q3,2013,Information and communication (J),1018.51,52962.52
+2013Q4,2013,Information and communication (J),1002.93,52152.36
+2014Q1,2014,Information and communication (J),1037.2,53934.4
+2014Q2,2014,Information and communication (J),1022.39,53164.28
+2014Q3,2014,Information and communication (J),1019.08,52992.16
+2014Q4,2014,Information and communication (J),1031.33,53629.16
+2015Q1,2015,Information and communication (J),1101.32,57268.64
+2015Q2,2015,Information and communication (J),1063.48,55300.96
+2015Q3,2015,Information and communication (J),1070.36,55658.72
+2015Q4,2015,Information and communication (J),1070.31,55656.12
+2016Q1,2016,Information and communication (J),1141.66,59366.32
+2016Q2,2016,Information and communication (J),1054.25,54821.0
+2016Q3,2016,Information and communication (J),1060.03,55121.56
+2016Q4,2016,Information and communication (J),1047.74,54482.48
+2017Q1,2017,Information and communication (J),1096.27,57006.04
+2017Q2,2017,Information and communication (J),1074.84,55891.68
+2017Q3,2017,Information and communication (J),1081.54,56240.08
+2017Q4,2017,Information and communication (J),1113.04,57878.08
+2018Q1,2018,Information and communication (J),1195.43,62162.36
+2018Q2,2018,Information and communication (J),1173.82,61038.64
+2018Q3,2018,Information and communication (J),1175.92,61147.84
+2018Q4,2018,Information and communication (J),1168.5,60762.0
+2019Q1,2019,Information and communication (J),1269.95,66037.4
+2019Q2,2019,Information and communication (J),1198.52,62323.04
+2019Q3,2019,Information and communication (J),1241.45,64555.4
+2019Q4,2019,Information and communication (J),1240.01,64480.52
+2020Q1,2020,Information and communication (J),1323.93,68844.36
+2020Q2,2020,Information and communication (J),1267.26,65897.52
+2020Q3,2020,Information and communication (J),1270.4,66060.8
+2020Q4,2020,Information and communication (J),1308.68,68051.36
+2021Q1,2021,Information and communication (J),1428.6,74287.2
+2021Q2,2021,Information and communication (J),1299.98,67598.96
+2021Q3,2021,Information and communication (J),1335.88,69465.76
+2021Q4,2021,Information and communication (J),1376.7,71588.4
+2022Q1,2022,Information and communication (J),1510.01,78520.52
+2022Q2,2022,Information and communication (J),1448.06,75299.12
+2022Q3,2022,Information and communication (J),1493.83,77679.16
+2022Q4,2022,Information and communication (J),1516.16,78840.32
+2023Q1,2023,Information and communication (J),1652.72,85941.44
+2023Q2,2023,Information and communication (J),1554.55,80836.6
+2023Q3,2023,Information and communication (J),1524.47,79272.44
+2023Q4,2023,Information and communication (J),1581.02,82213.04
+2024Q1,2024,Information and communication (J),1768.86,91980.72
+2024Q2,2024,Information and communication (J),1649.0,85748.0
+2024Q3,2024,Information and communication (J),1651.31,85868.12
+2024Q4,2024,Information and communication (J),1673.03,86997.56
+2025Q1,2025,Information and communication (J),1835.66,95454.32
+2025Q2,2025,Information and communication (J),1674.21,87058.92
+2025Q3,2025,Information and communication (J),1690.87,87925.24
+2025Q4,2025,Information and communication (J),1700.15,88407.8
+2026Q1,2026,Information and communication (J),1846.81,96034.12
+2026Q2,2026,Information and communication (J),1726.2,89762.4
+2026Q3,2026,Information and communication (J),1696.11,88197.72
+2008Q1,2008,"Professional, scientific and technical activities (M)",811.6,42203.2
+2008Q2,2008,"Professional, scientific and technical activities (M)",812.93,42272.36
+2008Q3,2008,"Professional, scientific and technical activities (M)",799.0,41548.0
+2008Q4,2008,"Professional, scientific and technical activities (M)",822.82,42786.64
+2009Q1,2009,"Professional, scientific and technical activities (M)",849.41,44169.32
+2009Q2,2009,"Professional, scientific and technical activities (M)",807.24,41976.48
+2009Q3,2009,"Professional, scientific and technical activities (M)",791.63,41164.76
+2009Q4,2009,"Professional, scientific and technical activities (M)",793.13,41242.76
+2010Q1,2010,"Professional, scientific and technical activities (M)",857.57,44593.64
+2010Q2,2010,"Professional, scientific and technical activities (M)",814.78,42368.56
+2010Q3,2010,"Professional, scientific and technical activities (M)",772.94,40192.88
+2010Q4,2010,"Professional, scientific and technical activities (M)",743.64,38669.28
+2011Q1,2011,"Professional, scientific and technical activities (M)",740.89,38526.28
+2011Q2,2011,"Professional, scientific and technical activities (M)",756.32,39328.64
+2011Q3,2011,"Professional, scientific and technical activities (M)",742.52,38611.04
+2011Q4,2011,"Professional, scientific and technical activities (M)",777.14,40411.28
+2012Q1,2012,"Professional, scientific and technical activities (M)",856.81,44554.12
+2012Q2,2012,"Professional, scientific and technical activities (M)",812.78,42264.56
+2012Q3,2012,"Professional, scientific and technical activities (M)",772.5,40170.0
+2012Q4,2012,"Professional, scientific and technical activities (M)",790.61,41111.72
+2013Q1,2013,"Professional, scientific and technical activities (M)",826.33,42969.16
+2013Q2,2013,"Professional, scientific and technical activities (M)",813.98,42326.96
+2013Q3,2013,"Professional, scientific and technical activities (M)",792.28,41198.56
+2013Q4,2013,"Professional, scientific and technical activities (M)",817.31,42500.12
+2014Q1,2014,"Professional, scientific and technical activities (M)",829.51,43134.52
+2014Q2,2014,"Professional, scientific and technical activities (M)",780.74,40598.48
+2014Q3,2014,"Professional, scientific and technical activities (M)",763.35,39694.2
+2014Q4,2014,"Professional, scientific and technical activities (M)",791.55,41160.6
+2015Q1,2015,"Professional, scientific and technical activities (M)",803.08,41760.16
+2015Q2,2015,"Professional, scientific and technical activities (M)",799.54,41576.08
+2015Q3,2015,"Professional, scientific and technical activities (M)",796.05,41394.6
+2015Q4,2015,"Professional, scientific and technical activities (M)",828.75,43095.0
+2016Q1,2016,"Professional, scientific and technical activities (M)",862.04,44826.08
+2016Q2,2016,"Professional, scientific and technical activities (M)",846.48,44016.96
+2016Q3,2016,"Professional, scientific and technical activities (M)",839.7,43664.4
+2016Q4,2016,"Professional, scientific and technical activities (M)",884.75,46007.0
+2017Q1,2017,"Professional, scientific and technical activities (M)",890.67,46314.84
+2017Q2,2017,"Professional, scientific and technical activities (M)",873.54,45424.08
+2017Q3,2017,"Professional, scientific and technical activities (M)",879.19,45717.88
+2017Q4,2017,"Professional, scientific and technical activities (M)",916.65,47665.8
+2018Q1,2018,"Professional, scientific and technical activities (M)",922.97,47994.44
+2018Q2,2018,"Professional, scientific and technical activities (M)",914.95,47577.4
+2018Q3,2018,"Professional, scientific and technical activities (M)",901.37,46871.24
+2018Q4,2018,"Professional, scientific and technical activities (M)",924.87,48093.24
+2019Q1,2019,"Professional, scientific and technical activities (M)",913.89,47522.28
+2019Q2,2019,"Professional, scientific and technical activities (M)",952.94,49552.88
+2019Q3,2019,"Professional, scientific and technical activities (M)",948.0,49296.0
+2019Q4,2019,"Professional, scientific and technical activities (M)",974.01,50648.52
+2020Q1,2020,"Professional, scientific and technical activities (M)",965.45,50203.4
+2020Q2,2020,"Professional, scientific and technical activities (M)",921.64,47925.28
+2020Q3,2020,"Professional, scientific and technical activities (M)",906.67,47146.84
+2020Q4,2020,"Professional, scientific and technical activities (M)",1039.96,54077.92
+2021Q1,2021,"Professional, scientific and technical activities (M)",1006.31,52328.12
+2021Q2,2021,"Professional, scientific and technical activities (M)",1028.22,53467.44
+2021Q3,2021,"Professional, scientific and technical activities (M)",1031.24,53624.48
+2021Q4,2021,"Professional, scientific and technical activities (M)",1087.9,56570.8
+2022Q1,2022,"Professional, scientific and technical activities (M)",1096.6,57023.2
+2022Q2,2022,"Professional, scientific and technical activities (M)",1074.57,55877.64
+2022Q3,2022,"Professional, scientific and technical activities (M)",1034.48,53792.96
+2022Q4,2022,"Professional, scientific and technical activities (M)",1091.23,56743.96
+2023Q1,2023,"Professional, scientific and technical activities (M)",1091.3,56747.6
+2023Q2,2023,"Professional, scientific and technical activities (M)",1118.99,58187.48
+2023Q3,2023,"Professional, scientific and technical activities (M)",1107.53,57591.56
+2023Q4,2023,"Professional, scientific and technical activities (M)",1144.02,59489.04
+2024Q1,2024,"Professional, scientific and technical activities (M)",1157.39,60184.28
+2024Q2,2024,"Professional, scientific and technical activities (M)",1156.49,60137.48
+2024Q3,2024,"Professional, scientific and technical activities (M)",1141.58,59362.16
+2024Q4,2024,"Professional, scientific and technical activities (M)",1192.45,62007.4
+2025Q1,2025,"Professional, scientific and technical activities (M)",1242.79,64625.08
+2025Q2,2025,"Professional, scientific and technical activities (M)",1228.25,63869.0
+2025Q3,2025,"Professional, scientific and technical activities (M)",1194.44,62110.88
+2025Q4,2025,"Professional, scientific and technical activities (M)",1245.07,64743.64
+2026Q1,2026,"Professional, scientific and technical activities (M)",1293.37,67255.24
+2026Q2,2026,"Professional, scientific and technical activities (M)",1269.29,66003.08
+2026Q3,2026,"Professional, scientific and technical activities (M)",1232.6,64095.2
+2008Q1,2008,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),507.1,26369.2
+2008Q2,2008,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),512.62,26656.24
+2008Q3,2008,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),508.29,26431.08
+2008Q4,2008,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),518.78,26976.56
+2009Q1,2009,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),498.98,25946.96
+2009Q2,2009,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),496.53,25819.56
+2009Q3,2009,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),498.91,25943.32
+2009Q4,2009,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),503.33,26173.16
+2010Q1,2010,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),483.65,25149.8
+2010Q2,2010,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),505.21,26270.92
+2010Q3,2010,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),499.11,25953.72
+2010Q4,2010,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),520.67,27074.84
+2011Q1,2011,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),495.11,25745.72
+2011Q2,2011,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),505.57,26289.64
+2011Q3,2011,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),507.7,26400.4
+2011Q4,2011,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),518.31,26952.12
+2012Q1,2012,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),518.08,26940.16
+2012Q2,2012,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),521.03,27093.56
+2012Q3,2012,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),510.48,26544.96
+2012Q4,2012,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),519.38,27007.76
+2013Q1,2013,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),518.22,26947.44
+2013Q2,2013,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),531.36,27630.72
+2013Q3,2013,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),510.16,26528.32
+2013Q4,2013,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),533.33,27733.16
+2014Q1,2014,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),519.73,27025.96
+2014Q2,2014,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),530.57,27589.64
+2014Q3,2014,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),519.44,27010.88
+2014Q4,2014,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),528.96,27505.92
+2015Q1,2015,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),532.36,27682.72
+2015Q2,2015,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),535.84,27863.68
+2015Q3,2015,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),534.31,27784.12
+2015Q4,2015,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),551.59,28682.68
+2016Q1,2016,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),541.12,28138.24
+2016Q2,2016,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),551.48,28676.96
+2016Q3,2016,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),545.81,28382.12
+2016Q4,2016,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),571.38,29711.76
+2017Q1,2017,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),551.47,28676.44
+2017Q2,2017,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),567.52,29511.04
+2017Q3,2017,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),553.1,28761.2
+2017Q4,2017,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),582.99,30315.48
+2018Q1,2018,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),563.0,29276.0
+2018Q2,2018,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),574.89,29894.28
+2018Q3,2018,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),566.53,29459.56
+2018Q4,2018,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),594.03,30889.56
+2019Q1,2019,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),591.3,30747.6
+2019Q2,2019,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),593.43,30858.36
+2019Q3,2019,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),597.26,31057.52
+2019Q4,2019,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),602.86,31348.72
+2020Q1,2020,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),619.46,32211.92
+2020Q2,2020,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),600.41,31221.32
+2020Q3,2020,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),605.19,31469.88
+2020Q4,2020,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),635.24,33032.48
+2021Q1,2021,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),622.72,32381.44
+2021Q2,2021,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),634.07,32971.64
+2021Q3,2021,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),629.32,32724.64
+2021Q4,2021,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),659.06,34271.12
+2022Q1,2022,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),654.39,34028.28
+2022Q2,2022,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),665.4,34600.8
+2022Q3,2022,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),645.48,33564.96
+2022Q4,2022,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),652.08,33908.16
+2023Q1,2023,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),663.65,34509.8
+2023Q2,2023,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),673.53,35023.56
+2023Q3,2023,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),676.44,35174.88
+2023Q4,2023,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),682.17,35472.84
+2024Q1,2024,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),695.98,36190.96
+2024Q2,2024,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),715.83,37223.16
+2024Q3,2024,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),698.55,36324.6
+2024Q4,2024,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),718.43,37358.36
+2025Q1,2025,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),735.92,38267.84
+2025Q2,2025,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),754.37,39227.24
+2025Q3,2025,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),727.74,37842.48
+2025Q4,2025,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),744.89,38734.28
+2026Q1,2026,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),741.28,38546.56
+2026Q2,2026,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),758.61,39447.72
+2026Q3,2026,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),788.02,40977.04

@@ -1,0 +1,405 @@
+{
+  "latest": {
+    "rppi_ym": "2026-10",
+    "dublin_rppi": 180.2,
+    "ex_dublin_rppi": 243.7,
+    "national_rppi_yoy": 4.4,
+    "unemp_ym": "2026-11",
+    "unemp_rate": 4.7,
+    "rent_yr": 2025,
+    "dublin_monthly_rent": 2158.8,
+    "earn_q": "2026Q3",
+    "ict_annual_eur": 88197.72,
+    "all_annual_eur": 53687.92,
+    "hosp_annual_eur": 26756.08,
+    "aff_yr": 2025,
+    "ict_rent_pct_gross": 28.9,
+    "ict_rent_pct_net": 43.4,
+    "all_rent_pct_gross": 49.3,
+    "all_rent_pct_net": 63.1,
+    "ict_net_annual_eur": 59705.61,
+    "all_net_annual_eur": 41060.38
+  },
+  "top_counties": [
+    {
+      "year": 2025,
+      "county": "Dublin",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 2158.8
+    },
+    {
+      "year": 2025,
+      "county": "Wicklow",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1729.91
+    },
+    {
+      "year": 2025,
+      "county": "Kildare",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1700.75
+    },
+    {
+      "year": 2025,
+      "county": "Galway",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1637.33
+    },
+    {
+      "year": 2025,
+      "county": "Limerick",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1618.93
+    },
+    {
+      "year": 2025,
+      "county": "Cork",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1541.78
+    },
+    {
+      "year": 2025,
+      "county": "Meath",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1541.52
+    },
+    {
+      "year": 2025,
+      "county": "Louth",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1433.28
+    },
+    {
+      "year": 2025,
+      "county": "Carlow",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1316.42
+    },
+    {
+      "year": 2025,
+      "county": "Westmeath",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1257.0
+    },
+    {
+      "year": 2025,
+      "county": "Waterford",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1247.24
+    },
+    {
+      "year": 2025,
+      "county": "Laois",
+      "bedrooms": "All bedrooms",
+      "property_type": "All property types",
+      "avg_rent_eur": 1234.64
+    }
+  ],
+  "earnings_latest": [
+    {
+      "short": "ICT (J)",
+      "avg_weekly_eur": 1696.11,
+      "annualised_eur": 88197.72,
+      "net_annual_eur": 58894.82,
+      "eff_tax_pct": 33.22
+    },
+    {
+      "short": "Finance & Ins (K)",
+      "avg_weekly_eur": 1462.34,
+      "annualised_eur": 76041.68,
+      "net_annual_eur": 53088.79,
+      "eff_tax_pct": 30.18
+    },
+    {
+      "short": "Prof/Sci/Tech (M)",
+      "avg_weekly_eur": 1232.6,
+      "annualised_eur": 64095.2,
+      "net_annual_eur": 47085.41,
+      "eff_tax_pct": 26.54
+    },
+    {
+      "short": "Industry (B-E)",
+      "avg_weekly_eur": 1149.32,
+      "annualised_eur": 59764.64,
+      "net_annual_eur": 44800.5,
+      "eff_tax_pct": 25.04
+    },
+    {
+      "short": "All Sectors Avg",
+      "avg_weekly_eur": 1032.46,
+      "annualised_eur": 53687.92,
+      "net_annual_eur": 41594.27,
+      "eff_tax_pct": 22.53
+    },
+    {
+      "short": "Health & Social (Q)",
+      "avg_weekly_eur": 1004.34,
+      "annualised_eur": 52225.68,
+      "net_annual_eur": 40822.75,
+      "eff_tax_pct": 21.83
+    },
+    {
+      "short": "Retail & Trade (G)",
+      "avg_weekly_eur": 788.02,
+      "annualised_eur": 40977.04,
+      "net_annual_eur": 34283.1,
+      "eff_tax_pct": 16.34
+    },
+    {
+      "short": "Hospitality (I)",
+      "avg_weekly_eur": 514.54,
+      "annualised_eur": 26756.08,
+      "net_annual_eur": 23916.13,
+      "eff_tax_pct": 10.61
+    }
+  ],
+  "afford_latest": [
+    {
+      "year": 2025,
+      "sector": "Information and communication (J)",
+      "dublin_monthly_rent_eur": 2158.8,
+      "annual_gross_eur": 89711.57,
+      "rent_pct_of_gross": 28.9,
+      "sector_short": "ICT (J)",
+      "tax_year_schedule": 2025,
+      "paye_eur": 23084.63,
+      "usc_eur": 3220.73,
+      "prsi_eur": 3700.6,
+      "total_tax_eur": 30005.96,
+      "effective_tax_rate_pct": 33.45,
+      "annual_net_eur": 59705.61,
+      "monthly_net_eur": 4975.47,
+      "rent_pct_of_net": 43.4
+    },
+    {
+      "year": 2025,
+      "sector": "Financial and insurance activities (K)",
+      "dublin_monthly_rent_eur": 2158.8,
+      "annual_gross_eur": 80470.65,
+      "rent_pct_of_gross": 32.2,
+      "sector_short": "Finance & Ins (K)",
+      "tax_year_schedule": 2025,
+      "paye_eur": 19388.26,
+      "usc_eur": 2481.45,
+      "prsi_eur": 3319.41,
+      "total_tax_eur": 25189.13,
+      "effective_tax_rate_pct": 31.3,
+      "annual_net_eur": 55281.52,
+      "monthly_net_eur": 4606.79,
+      "rent_pct_of_net": 46.9
+    },
+    {
+      "year": 2025,
+      "sector": "Professional, scientific and technical activities (M)",
+      "dublin_monthly_rent_eur": 2158.8,
+      "annual_gross_eur": 63837.15,
+      "rent_pct_of_gross": 40.6,
+      "sector_short": "Prof/Sci/Tech (M)",
+      "tax_year_schedule": 2025,
+      "paye_eur": 12734.86,
+      "usc_eur": 1461.11,
+      "prsi_eur": 2633.28,
+      "total_tax_eur": 16829.26,
+      "effective_tax_rate_pct": 26.36,
+      "annual_net_eur": 47007.89,
+      "monthly_net_eur": 3917.32,
+      "rent_pct_of_net": 55.1
+    },
+    {
+      "year": 2025,
+      "sector": "All NACE economic sectors",
+      "dublin_monthly_rent_eur": 2158.8,
+      "annual_gross_eur": 52588.9,
+      "rent_pct_of_gross": 49.3,
+      "sector_short": "All Sectors Avg",
+      "tax_year_schedule": 2025,
+      "paye_eur": 8235.56,
+      "usc_eur": 1123.67,
+      "prsi_eur": 2169.29,
+      "total_tax_eur": 11528.52,
+      "effective_tax_rate_pct": 21.92,
+      "annual_net_eur": 41060.38,
+      "monthly_net_eur": 3421.7,
+      "rent_pct_of_net": 63.1
+    },
+    {
+      "year": 2025,
+      "sector": "Wholesale and retail trade; repair of motor vehicles and motorcycles (G)",
+      "dublin_monthly_rent_eur": 2158.8,
+      "annual_gross_eur": 38517.96,
+      "rent_pct_of_gross": 67.3,
+      "sector_short": "Retail & Trade (G)",
+      "tax_year_schedule": 2025,
+      "paye_eur": 3703.59,
+      "usc_eur": 701.54,
+      "prsi_eur": 1588.87,
+      "total_tax_eur": 5994.0,
+      "effective_tax_rate_pct": 15.56,
+      "annual_net_eur": 32523.96,
+      "monthly_net_eur": 2710.33,
+      "rent_pct_of_net": 79.7
+    },
+    {
+      "year": 2025,
+      "sector": "Accommodation and food service activities (I)",
+      "dublin_monthly_rent_eur": 2158.8,
+      "annual_gross_eur": 24320.14,
+      "rent_pct_of_gross": 106.5,
+      "sector_short": "Hospitality (I)",
+      "tax_year_schedule": 2025,
+      "paye_eur": 864.03,
+      "usc_eur": 306.22,
+      "prsi_eur": 1003.21,
+      "total_tax_eur": 2173.46,
+      "effective_tax_rate_pct": 8.94,
+      "annual_net_eur": 22146.68,
+      "monthly_net_eur": 1845.56,
+      "rent_pct_of_net": 117.0
+    }
+  ],
+  "rppi_annual": [
+    {
+      "year": 2005,
+      "Dublin - all residential properties": 126.7,
+      "National - all residential properties": 131.8,
+      "National excluding Dublin - all residential properties": 148.8
+    },
+    {
+      "year": 2006,
+      "Dublin - all residential properties": 149.6,
+      "National - all residential properties": 151.4,
+      "National excluding Dublin - all residential properties": 168.2
+    },
+    {
+      "year": 2007,
+      "Dublin - all residential properties": 157.9,
+      "National - all residential properties": 162.7,
+      "National excluding Dublin - all residential properties": 182.6
+    },
+    {
+      "year": 2008,
+      "Dublin - all residential properties": 143.4,
+      "National - all residential properties": 151.4,
+      "National excluding Dublin - all residential properties": 172.1
+    },
+    {
+      "year": 2009,
+      "Dublin - all residential properties": 108.3,
+      "National - all residential properties": 122.4,
+      "National excluding Dublin - all residential properties": 143.6
+    },
+    {
+      "year": 2010,
+      "Dublin - all residential properties": 89.9,
+      "National - all residential properties": 106.0,
+      "National excluding Dublin - all residential properties": 126.5
+    },
+    {
+      "year": 2011,
+      "Dublin - all residential properties": 75.5,
+      "National - all residential properties": 87.9,
+      "National excluding Dublin - all residential properties": 103.8
+    },
+    {
+      "year": 2012,
+      "Dublin - all residential properties": 66.7,
+      "National - all residential properties": 76.0,
+      "National excluding Dublin - all residential properties": 88.1
+    },
+    {
+      "year": 2013,
+      "Dublin - all residential properties": 73.2,
+      "National - all residential properties": 77.0,
+      "National excluding Dublin - all residential properties": 82.0
+    },
+    {
+      "year": 2014,
+      "Dublin - all residential properties": 91.0,
+      "National - all residential properties": 89.7,
+      "National excluding Dublin - all residential properties": 88.4
+    },
+    {
+      "year": 2015,
+      "Dublin - all residential properties": 100.0,
+      "National - all residential properties": 100.0,
+      "National excluding Dublin - all residential properties": 100.0
+    },
+    {
+      "year": 2016,
+      "Dublin - all residential properties": 105.0,
+      "National - all residential properties": 107.5,
+      "National excluding Dublin - all residential properties": 110.0
+    },
+    {
+      "year": 2017,
+      "Dublin - all residential properties": 115.0,
+      "National - all residential properties": 119.1,
+      "National excluding Dublin - all residential properties": 123.4
+    },
+    {
+      "year": 2018,
+      "Dublin - all residential properties": 124.9,
+      "National - all residential properties": 131.3,
+      "National excluding Dublin - all residential properties": 138.2
+    },
+    {
+      "year": 2019,
+      "Dublin - all residential properties": 124.9,
+      "National - all residential properties": 134.4,
+      "National excluding Dublin - all residential properties": 144.8
+    },
+    {
+      "year": 2020,
+      "Dublin - all residential properties": 124.2,
+      "National - all residential properties": 134.8,
+      "National excluding Dublin - all residential properties": 146.4
+    },
+    {
+      "year": 2021,
+      "Dublin - all residential properties": 133.3,
+      "National - all residential properties": 146.0,
+      "National excluding Dublin - all residential properties": 159.8
+    },
+    {
+      "year": 2022,
+      "Dublin - all residential properties": 147.0,
+      "National - all residential properties": 164.0,
+      "National excluding Dublin - all residential properties": 182.2
+    },
+    {
+      "year": 2023,
+      "Dublin - all residential properties": 147.8,
+      "National - all residential properties": 169.0,
+      "National excluding Dublin - all residential properties": 191.3
+    },
+    {
+      "year": 2024,
+      "Dublin - all residential properties": 160.7,
+      "National - all residential properties": 183.4,
+      "National excluding Dublin - all residential properties": 207.3
+    },
+    {
+      "year": 2025,
+      "Dublin - all residential properties": 170.5,
+      "National - all residential properties": 197.2,
+      "National excluding Dublin - all residential properties": 225.2
+    },
+    {
+      "year": 2026,
+      "Dublin - all residential properties": 177.8,
+      "National - all residential properties": 207.2,
+      "National excluding Dublin - all residential properties": 238.2
+    }
+  ]
+}

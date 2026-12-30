@@ -1,0 +1,109 @@
+year,sector,dublin_monthly_rent_eur,annual_gross_eur,rent_pct_of_gross,sector_short,tax_year_schedule,paye_eur,usc_eur,prsi_eur,total_tax_eur,effective_tax_rate_pct,annual_net_eur,monthly_net_eur,rent_pct_of_net
+2008,Accommodation and food service activities (I),1271.28,18100.55,84.3,Hospitality (I),2025,0.0,181.83,0.0,181.83,1.0,17918.72,1493.23,85.1
+2008,All NACE economic sectors,1271.28,36762.44,41.5,All Sectors Avg,2025,3352.49,648.87,1516.45,5517.81,15.01,31244.63,2603.72,48.8
+2008,Financial and insurance activities (K),1271.28,55340.87,27.6,Finance & Ins (K),2025,9336.35,1206.23,2282.81,12825.38,23.18,42515.49,3542.96,35.9
+2008,Information and communication (J),1271.28,50114.61,30.4,ICT (J),2025,7245.84,1049.44,2067.23,10362.51,20.68,39752.1,3312.68,38.4
+2008,"Professional, scientific and technical activities (M)",1271.28,42202.55,36.1,Prof/Sci/Tech (M),2025,4440.51,812.08,1740.86,6993.44,16.57,35209.11,2934.09,43.3
+2008,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1271.28,26608.27,57.3,Retail & Trade (G),2025,1321.65,351.99,1097.59,2771.23,10.41,23837.04,1986.42,64.0
+2009,Accommodation and food service activities (I),1157.72,17610.58,78.9,Hospitality (I),2025,0.0,172.03,0.0,172.03,0.98,17438.55,1453.21,79.7
+2009,All NACE economic sectors,1157.72,36790.65,37.8,All Sectors Avg,2025,3358.13,649.72,1517.61,5525.46,15.02,31265.19,2605.43,44.4
+2009,Financial and insurance activities (K),1157.72,51460.37,27.0,Finance & Ins (K),2025,7784.15,1089.81,2122.74,10996.7,21.37,40463.67,3371.97,34.3
+2009,Information and communication (J),1157.72,48694.75,28.5,ICT (J),2025,6677.9,1006.84,2008.66,9693.4,19.91,39001.35,3250.11,35.6
+2009,"Professional, scientific and technical activities (M)",1157.72,42138.33,33.0,Prof/Sci/Tech (M),2025,4427.67,810.15,1738.21,6976.02,16.56,35162.31,2930.19,39.5
+2009,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1157.72,25970.75,53.5,Retail & Trade (G),2025,1194.15,339.24,1071.29,2604.68,10.03,23366.07,1947.17,59.5
+2010,Accommodation and food service activities (I),1042.43,16931.07,73.9,Hospitality (I),2025,0.0,158.44,0.0,158.44,0.94,16772.63,1397.72,74.6
+2010,All NACE economic sectors,1042.43,36277.28,34.5,All Sectors Avg,2025,3255.46,634.32,1496.44,5386.21,14.85,30891.07,2574.26,40.5
+2010,Financial and insurance activities (K),1042.43,53964.3,23.2,Finance & Ins (K),2025,8785.72,1164.93,2226.03,12176.68,22.56,41787.62,3482.3,29.9
+2010,Information and communication (J),1042.43,49039.38,25.5,ICT (J),2025,6815.75,1017.18,2022.87,9855.81,20.1,39183.57,3265.3,31.9
+2010,"Professional, scientific and technical activities (M)",1042.43,41456.09,30.2,Prof/Sci/Tech (M),2025,4291.22,789.68,1710.06,6790.96,16.38,34665.13,2888.76,36.1
+2010,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1042.43,26112.32,47.9,Retail & Trade (G),2025,1222.46,342.07,1077.13,2641.66,10.12,23470.66,1955.89,53.3
+2011,Accommodation and food service activities (I),1011.93,16859.05,72.0,Hospitality (I),2025,0.0,157.0,0.0,157.0,0.93,16702.05,1391.84,72.7
+2011,All NACE economic sectors,1011.93,35825.27,33.9,All Sectors Avg,2025,3165.05,620.76,1477.79,5263.6,14.69,30561.67,2546.81,39.7
+2011,Financial and insurance activities (K),1011.93,53417.0,22.7,Finance & Ins (K),2025,8566.8,1148.51,2203.45,11918.76,22.31,41498.24,3458.19,29.3
+2011,Information and communication (J),1011.93,49741.77,24.4,ICT (J),2025,7096.71,1038.25,2051.85,10186.81,20.48,39554.96,3296.25,30.7
+2011,"Professional, scientific and technical activities (M)",1011.93,39219.31,31.0,Prof/Sci/Tech (M),2025,3843.86,722.58,1617.8,6184.24,15.77,33035.07,2752.92,36.8
+2011,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1011.93,26346.97,46.1,Retail & Trade (G),2025,1269.39,346.76,1086.81,2702.97,10.26,23644.0,1970.33,51.4
+2012,Accommodation and food service activities (I),1027.43,16280.03,75.7,Hospitality (I),2025,0.0,145.42,0.0,145.42,0.89,16134.61,1344.55,76.4
+2012,All NACE economic sectors,1027.43,36065.9,34.2,All Sectors Avg,2025,3213.18,627.98,1487.72,5328.88,14.78,30737.02,2561.42,40.1
+2012,Financial and insurance activities (K),1027.43,53454.83,23.1,Finance & Ins (K),2025,8581.93,1149.64,2205.01,11936.59,22.33,41518.24,3459.85,29.7
+2012,Information and communication (J),1027.43,52053.43,23.7,ICT (J),2025,8021.37,1107.6,2147.2,11276.18,21.66,40777.25,3398.1,30.2
+2012,"Professional, scientific and technical activities (M)",1027.43,42025.1,29.3,Prof/Sci/Tech (M),2025,4405.02,806.75,1733.54,6945.31,16.53,35079.79,2923.32,35.1
+2012,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1027.43,26896.61,45.8,Retail & Trade (G),2025,1379.32,357.75,1109.49,2846.56,10.58,24050.05,2004.17,51.3
+2013,Accommodation and food service activities (I),1069.77,16059.81,79.9,Hospitality (I),2025,0.0,141.02,0.0,141.02,0.88,15918.79,1326.57,80.6
+2013,All NACE economic sectors,1069.77,35953.84,35.7,All Sectors Avg,2025,3190.77,624.62,1483.1,5298.48,14.74,30655.36,2554.61,41.9
+2013,Financial and insurance activities (K),1069.77,54204.02,23.7,Finance & Ins (K),2025,8881.61,1172.12,2235.92,12289.64,22.67,41914.38,3492.86,30.6
+2013,Information and communication (J),1069.77,53045.59,24.2,ICT (J),2025,8418.24,1137.37,2188.13,11743.73,22.14,41301.86,3441.82,31.1
+2013,"Professional, scientific and technical activities (M)",1069.77,42248.7,30.4,Prof/Sci/Tech (M),2025,4449.74,813.46,1742.76,7005.96,16.58,35242.74,2936.9,36.4
+2013,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1069.77,27209.91,47.2,Retail & Trade (G),2025,1441.98,364.02,1122.41,2928.41,10.76,24281.5,2023.46,52.9
+2014,Accommodation and food service activities (I),1159.42,16469.7,84.5,Hospitality (I),2025,0.0,149.21,0.0,149.21,0.91,16320.49,1360.04,85.2
+2014,All NACE economic sectors,1159.42,36041.2,38.6,All Sectors Avg,2025,3208.24,627.24,1486.7,5322.18,14.77,30719.02,2559.92,45.3
+2014,Financial and insurance activities (K),1159.42,56568.98,24.6,Finance & Ins (K),2025,9827.59,1243.07,2333.47,13404.13,23.7,43164.85,3597.07,32.2
+2014,Information and communication (J),1159.42,53430.0,26.0,ICT (J),2025,8572.0,1148.9,2203.99,11924.89,22.32,41505.11,3458.76,33.5
+2014,"Professional, scientific and technical activities (M)",1159.42,41146.95,33.8,Prof/Sci/Tech (M),2025,4229.39,780.41,1697.31,6707.11,16.3,34439.84,2869.99,40.4
+2014,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1159.42,27283.1,51.0,Retail & Trade (G),2025,1456.62,365.48,1125.43,2947.53,10.8,24335.57,2027.96,57.2
+2015,Accommodation and food service activities (I),1270.58,16599.7,91.9,Hospitality (I),2025,0.0,151.81,0.0,151.81,0.91,16447.89,1370.66,92.7
+2015,All NACE economic sectors,1270.58,36456.55,41.8,All Sectors Avg,2025,3291.31,639.7,1503.83,5434.84,14.91,31021.71,2585.14,49.1
+2015,Financial and insurance activities (K),1270.58,55380.91,27.5,Finance & Ins (K),2025,9352.36,1207.43,2284.46,12844.25,23.19,42536.66,3544.72,35.8
+2015,Information and communication (J),1270.58,55971.11,27.2,ICT (J),2025,9588.44,1225.13,2308.81,13122.39,23.44,42848.72,3570.73,35.6
+2015,"Professional, scientific and technical activities (M)",1270.58,41956.46,36.3,Prof/Sci/Tech (M),2025,4391.29,804.69,1730.7,6926.69,16.51,35029.77,2919.15,43.5
+2015,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1270.58,28003.3,54.4,Retail & Trade (G),2025,1600.66,386.1,1155.14,3141.9,11.22,24861.4,2071.78,61.3
+2016,Accommodation and food service activities (I),1365.4,17184.57,95.3,Hospitality (I),2025,0.0,163.51,0.0,163.51,0.95,17021.06,1418.42,96.3
+2016,All NACE economic sectors,1365.4,36934.04,44.4,All Sectors Avg,2025,3386.81,654.02,1523.53,5564.36,15.07,31369.68,2614.14,52.2
+2016,Financial and insurance activities (K),1365.4,56928.04,28.8,Finance & Ins (K),2025,9971.22,1253.84,2348.28,13573.34,23.84,43354.7,3612.89,37.8
+2016,Information and communication (J),1365.4,55947.84,29.3,ICT (J),2025,9579.14,1224.44,2307.85,13111.42,23.44,42836.42,3569.7,38.2
+2016,"Professional, scientific and technical activities (M)",1365.4,44628.61,36.7,Prof/Sci/Tech (M),2025,5051.44,884.86,1840.93,7777.23,17.43,36851.38,3070.95,44.5
+2016,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1365.4,28727.27,57.0,Retail & Trade (G),2025,1745.45,407.82,1185.0,3338.27,11.62,25389.0,2115.75,64.5
+2017,Accommodation and food service activities (I),1484.24,17595.5,101.2,Hospitality (I),2025,0.0,171.73,0.0,171.73,0.98,17423.77,1451.98,102.2
+2017,All NACE economic sectors,1484.24,37635.65,47.3,All Sectors Avg,2025,3527.13,675.07,1552.47,5754.67,15.29,31880.98,2656.75,55.9
+2017,Financial and insurance activities (K),1484.24,58106.62,30.7,Finance & Ins (K),2025,10442.65,1289.2,2396.9,14128.74,24.32,43977.88,3664.82,40.5
+2017,Information and communication (J),1484.24,56753.97,31.4,ICT (J),2025,9901.59,1248.62,2341.1,13491.31,23.77,43262.66,3605.22,41.2
+2017,"Professional, scientific and technical activities (M)",1484.24,46280.65,38.5,Prof/Sci/Tech (M),2025,5712.26,934.42,1909.08,8555.76,18.49,37724.89,3143.74,47.2
+2017,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1484.24,29316.04,60.8,Retail & Trade (G),2025,1863.21,425.48,1209.29,3497.98,11.93,25818.06,2151.51,69.0
+2018,Accommodation and food service activities (I),1609.7,18253.95,105.8,Hospitality (I),2025,0.0,184.9,0.0,184.9,1.01,18069.05,1505.75,106.9
+2018,All NACE economic sectors,1609.7,38847.77,49.7,All Sectors Avg,2025,3769.55,711.43,1602.47,6083.46,15.66,32764.31,2730.36,59.0
+2018,Financial and insurance activities (K),1609.7,61263.02,31.5,Finance & Ins (K),2025,11705.21,1383.89,2527.1,15616.2,25.49,45646.82,3803.9,42.3
+2018,Information and communication (J),1609.7,61277.71,31.5,ICT (J),2025,11711.08,1384.33,2527.71,15623.12,25.5,45654.59,3804.55,42.3
+2018,"Professional, scientific and technical activities (M)",1609.7,47634.08,40.6,Prof/Sci/Tech (M),2025,6253.63,975.02,1964.91,9193.56,19.3,38440.52,3203.38,50.3
+2018,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1609.7,29879.85,64.6,Retail & Trade (G),2025,1975.97,442.4,1232.54,3650.91,12.22,26228.94,2185.75,73.6
+2019,Accommodation and food service activities (I),1694.36,19149.0,106.2,Hospitality (I),2025,0.0,202.8,789.9,992.7,5.18,18156.3,1513.03,112.0
+2019,All NACE economic sectors,1694.36,40277.51,50.5,All Sectors Avg,2025,4055.5,754.33,1661.45,6471.27,16.07,33806.24,2817.19,60.1
+2019,Financial and insurance activities (K),1694.36,63084.97,32.2,Finance & Ins (K),2025,12433.99,1438.55,2602.26,16474.79,26.12,46610.18,3884.18,43.6
+2019,Information and communication (J),1694.36,64349.09,31.6,ICT (J),2025,12939.64,1476.47,2654.4,17070.51,26.53,47278.58,3939.88,43.0
+2019,"Professional, scientific and technical activities (M)",1694.36,49254.92,41.3,Prof/Sci/Tech (M),2025,6901.97,1023.65,2031.77,9957.38,20.22,39297.54,3274.79,51.7
+2019,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1694.36,31003.05,65.6,Retail & Trade (G),2025,2200.61,476.09,1278.88,3955.58,12.76,27047.47,2253.96,75.2
+2020,Accommodation and food service activities (I),1736.52,20093.45,103.7,Hospitality (I),2025,18.69,221.69,828.85,1069.23,5.32,19024.22,1585.35,109.5
+2020,All NACE economic sectors,1736.52,42378.44,49.2,All Sectors Avg,2025,4475.69,817.35,1748.11,7041.15,16.61,35337.29,2944.77,59.0
+2020,Financial and insurance activities (K),1736.52,64880.79,32.1,Finance & Ins (K),2025,13152.32,1492.42,2676.33,17321.07,26.7,47559.72,3963.31,43.8
+2020,Information and communication (J),1736.52,67213.51,31.0,ICT (J),2025,14085.4,1562.41,2772.56,18420.37,27.41,48793.14,4066.1,42.7
+2020,"Professional, scientific and technical activities (M)",1736.52,49838.36,41.8,Prof/Sci/Tech (M),2025,7135.34,1041.15,2055.83,10232.33,20.53,39606.03,3300.5,52.6
+2020,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1736.52,31983.9,65.2,Retail & Trade (G),2025,2396.78,505.52,1319.34,4221.63,13.2,27762.27,2313.52,75.1
+2021,Accommodation and food service activities (I),1770.14,20300.41,104.6,Hospitality (I),2025,60.08,225.83,837.39,1123.3,5.53,19177.11,1598.09,110.8
+2021,All NACE economic sectors,1770.14,44390.97,47.9,All Sectors Avg,2025,4956.39,877.73,1831.13,7665.24,17.27,36725.73,3060.48,57.8
+2021,Financial and insurance activities (K),1770.14,67282.54,31.6,Finance & Ins (K),2025,14113.02,1564.48,2775.4,18452.9,27.43,48829.64,4069.14,43.5
+2021,Information and communication (J),1770.14,70735.08,30.0,ICT (J),2025,15494.03,1702.61,2917.82,20114.46,28.44,50620.62,4218.38,42.0
+2021,"Professional, scientific and technical activities (M)",1770.14,53997.71,39.3,Prof/Sci/Tech (M),2025,8799.08,1165.93,2227.41,12192.42,22.58,41805.29,3483.77,50.8
+2021,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1770.14,33087.21,64.2,Retail & Trade (G),2025,2617.44,538.62,1364.85,4520.91,13.66,28566.3,2380.53,74.4
+2022,Accommodation and food service activities (I),1856.43,21201.7,105.1,Hospitality (I),2025,240.34,243.85,874.57,1358.76,6.41,19842.94,1653.58,112.3
+2022,All NACE economic sectors,1856.43,45946.55,48.5,All Sectors Avg,2025,5578.62,924.4,1895.3,8398.31,18.28,37548.24,3129.02,59.3
+2022,Financial and insurance activities (K),1856.43,69667.39,32.0,Finance & Ins (K),2025,15066.96,1636.02,2873.78,19576.76,28.1,50090.63,4174.22,44.5
+2022,Information and communication (J),1856.43,77584.78,28.7,ICT (J),2025,18233.91,2250.58,3200.37,23684.87,30.53,53899.91,4491.66,41.3
+2022,"Professional, scientific and technical activities (M)",1856.43,55859.44,39.9,Prof/Sci/Tech (M),2025,9543.78,1221.78,2304.2,13069.76,23.4,42789.68,3565.81,52.1
+2022,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1856.43,34025.55,65.5,Retail & Trade (G),2025,2805.11,566.77,1403.55,4775.43,14.03,29250.12,2437.51,76.2
+2023,Accommodation and food service activities (I),1964.81,22414.99,105.2,Hospitality (I),2025,483.0,268.12,924.62,1675.74,7.48,20739.25,1728.27,113.7
+2023,All NACE economic sectors,1964.81,47752.25,49.4,All Sectors Avg,2025,6300.9,978.57,1969.78,9249.25,19.37,38503.0,3208.58,61.2
+2023,Financial and insurance activities (K),1964.81,73074.95,32.3,Finance & Ins (K),2025,16429.98,1889.8,3014.34,21334.12,29.19,51740.83,4311.74,45.6
+2023,Information and communication (J),1964.81,82065.88,28.7,ICT (J),2025,20026.35,2609.07,3385.22,26020.64,31.71,56045.24,4670.44,42.1
+2023,"Professional, scientific and technical activities (M)",1964.81,58003.92,40.6,Prof/Sci/Tech (M),2025,10401.57,1286.12,2392.66,14080.35,24.27,43923.57,3660.3,53.7
+2023,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),1964.81,35045.27,67.3,Retail & Trade (G),2025,3009.05,597.36,1445.62,5052.03,14.42,29993.24,2499.44,78.6
+2024,Accommodation and food service activities (I),2068.66,23179.39,107.1,Hospitality (I),2025,635.88,283.41,956.15,1875.44,8.09,21303.95,1775.33,116.5
+2024,All NACE economic sectors,2068.66,50371.75,49.3,All Sectors Avg,2025,7348.7,1057.15,2077.83,10483.69,20.81,39888.06,3324.01,62.2
+2024,Financial and insurance activities (K),2068.66,76365.51,32.5,Finance & Ins (K),2025,17746.2,2153.04,3150.08,23049.32,30.18,53316.19,4443.02,46.6
+2024,Information and communication (J),2068.66,87648.6,28.3,ICT (J),2025,22259.44,3055.69,3615.5,28930.63,33.01,58717.97,4893.16,42.3
+2024,"Professional, scientific and technical activities (M)",2068.66,60422.83,41.1,Prof/Sci/Tech (M),2025,11369.13,1358.68,2492.44,15220.26,25.19,45202.57,3766.88,54.9
+2024,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),2068.66,36774.27,67.5,Retail & Trade (G),2025,3354.85,649.23,1516.94,5521.02,15.01,31253.25,2604.44,79.4
+2025,Accommodation and food service activities (I),2158.8,24320.14,106.5,Hospitality (I),2025,864.03,306.22,1003.21,2173.46,8.94,22146.68,1845.56,117.0
+2025,All NACE economic sectors,2158.8,52588.9,49.3,All Sectors Avg,2025,8235.56,1123.67,2169.29,11528.52,21.92,41060.38,3421.7,63.1
+2025,Financial and insurance activities (K),2158.8,80470.65,32.2,Finance & Ins (K),2025,19388.26,2481.45,3319.41,25189.13,31.3,55281.52,4606.79,46.9
+2025,Information and communication (J),2158.8,89711.57,28.9,ICT (J),2025,23084.63,3220.73,3700.6,30005.96,33.45,59705.61,4975.47,43.4
+2025,"Professional, scientific and technical activities (M)",2158.8,63837.15,40.6,Prof/Sci/Tech (M),2025,12734.86,1461.11,2633.28,16829.26,26.36,47007.89,3917.32,55.1
+2025,Wholesale and retail trade; repair of motor vehicles and motorcycles (G),2158.8,38517.96,67.3,Retail & Trade (G),2025,3703.59,701.54,1588.87,5994.0,15.56,32523.96,2710.33,79.7

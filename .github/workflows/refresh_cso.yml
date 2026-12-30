@@ -1,0 +1,72 @@
+name: Refresh CSO Ireland Open Data
+
+on:
+  schedule:
+    # Run monthly on the 15th at 07:00 UTC after CSO PxStat monthly/quarterly releases
+    - cron: "0 7 15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-cso-warehouse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pipeline dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas numpy matplotlib
+
+      - name: Fetch latest CSO.ie PxStat datasets
+        run: python3 scripts/fetch_cso_data.py
+
+      - name: Rebuild SQLite warehouse, charts, and dashboard
+        run: python3 scripts/build_pipeline.py
+
+      - name: Run data-integrity and Irish tax calculator tests
+        run: python3 tests/test_project2.py
+
+      - name: Append refresh entry to DATA_CHANGELOG.md if data changed
+        run: |
+          if ! git diff --quiet DATA_SOURCE.md reports/summary_metrics.json; then
+            DATE_UTC=$(date -u +"%Y-%m-%d %H:%M UTC")
+            python3 - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          sm = json.loads(Path("reports/summary_metrics.json").read_text())
+          L = sm["latest"]
+          ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+          entry = (
+              f"\n## {ts} (Automated CSO Refresh)\n"
+              f"- **HPM09** through `{L['rppi_ym']}` (Dublin RPPI `{L['dublin_rppi']}`, Ex-Dublin `{L['ex_dublin_rppi']}`, National YoY `+{L['national_rppi_yoy']}%`)\n"
+              f"- **RIA02** through `{L['rent_yr']}` (Dublin Avg Rent `€{L['dublin_monthly_rent']:,.2f}/mo`)\n"
+              f"- **EHQ03** through `{L['earn_q']}` (ICT `€{L['ict_annual_eur']:,.2f}/yr`, All Sectors `€{L['all_annual_eur']:,.2f}/yr`)\n"
+              f"- **MUM01** through `{L['unemp_ym']}` (Unemployment `{L['unemp_rate']}%`)\n"
+          )
+          p = Path("DATA_CHANGELOG.md")
+          p.write_text(p.read_text() + entry, encoding="utf-8")
+          PY
+          fi
+
+      - name: Commit refreshed artifacts if changed
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add DATA_SOURCE.md DATA_CHANGELOG.md data/processed/ reports/ dashboard/
+            git commit -m "chore(data): automated monthly CSO.ie PxStat refresh"
+            git push
+          else
+            echo "No upstream CSO dataset changes detected."
+          fi
